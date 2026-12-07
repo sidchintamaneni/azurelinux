@@ -29,7 +29,6 @@ Source2:        cbl-mariner-ca-20211013.pem
 Source3:        50_mariner_mshv.cfg
 Source4:        50_mariner_mshv_menuentry
 Source5:        config_aarch64
-Patch0:         0001-KVM-x86-Unconditionally-reset-MMU-context-when-emulating-INIT.patch
 BuildRequires:  audit-devel
 BuildRequires:  bash
 BuildRequires:  bc
