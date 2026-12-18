@@ -17,7 +17,7 @@
 
 Summary:        Mariner kernel that has MSHV Host support
 Name:           kernel-mshv
-Version:        6.18.58.mshv5
+Version:        6.18.58.mshv6
 Release:        1%{?dist}
 License:        GPLv2
 Group:          Development/Tools
@@ -265,6 +265,9 @@ echo "initrd of kernel %{uname_r} removed" >&2
 %{_includedir}/perf/perf_dlfilter.h
 
 %changelog
+* Fri Dec 18 2026 Siddharth Chintamaneni <siddharthc@microsoft.com> - 6.18.58.mshv6-1
+- Update kernel-mshv to 6.18.58.mshv6 for buddy build validation.
+
 * Mon Dec 14 2026 Siddharth Chintamaneni <siddharthc@microsoft.com> - 6.18.58.mshv5-1
 - Update kernel-mshv to 6.18.58.mshv5 for buddy build validation.
 
